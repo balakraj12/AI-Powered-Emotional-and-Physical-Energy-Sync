@@ -1,0 +1,6 @@
+{
+  "name": "Somatic Emotional and Physical Energy Sync",
+  "description": "An enterprise-grade full-stack web application that synchronizes emotional state and physical energy levels using localized tracking and personalized insights.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
